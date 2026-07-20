@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MUST Inverter Control</string>
+    <string name="app_title">MUST 10kW Inverter Manager</string>
+    <string name="status_connected">🟢 I lidhur</string>
+    <string name="status_disconnected">🔴 Nuk lidhur</string>
+    <string name="status_connecting">🟡 Duke u lidhur...</string>
+</resources>

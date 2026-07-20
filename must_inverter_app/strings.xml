@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MUST Inverter Control</string>
+    <string name="app_title">MUST 10kW Inverter Manager</string>
+    <string name="status_connected">🟢 I lidhur</string>
+    <string name="status_disconnected">🔴 Nuk lidhur</string>
+    <string name="battery_section">🔋 BATERIA</string>
+    <string name="ac_grid_section">⚡ RRJETI AC</string>
+    <string name="pv_section">☀️ PANELET DIELLORE</string>
+    <string name="control_section">🎛️ KONTROL</string>
+    <string name="btn_power_on">NDIZ</string>
+    <string name="btn_power_off">FIK</string>
+    <string name="btn_refresh">RIFRESKO</string>
+    <string name="voltage">Tension</string>
+    <string name="current">Rrymë</string>
+    <string name="power">Fuqi</string>
+    <string name="soc">Përqindja (SOC)</string>
+    <string name="energy">Energji</string>
+</resources>
